@@ -2,10 +2,10 @@ cask "loupe" do
   version "0.15.1"
   sha256 "18d7b4835bcf0356422925f7c3f1fd11b36e3921fa7c8b3bf5605ca57a19fcde"
 
-  url "https://github.com/alidevs/loupe-releases/releases/download/v#{version}/Loupe-#{version}.zip"
+  url "https://github.com/alidevs/loupe/releases/download/v#{version}/Loupe-#{version}.zip"
   name "Loupe"
   desc "Database client for PostgreSQL and MySQL"
-  homepage "https://github.com/alidevs/loupe-releases"
+  homepage "https://github.com/alidevs/loupe"
 
   livecheck do
     url :url
