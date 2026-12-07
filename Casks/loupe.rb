@@ -1,6 +1,6 @@
 cask "loupe" do
-  version "0.15.4"
-  sha256 "0ab387fa5637d7b0938778c40523dacb7a49fbd143eb5e3d9718168061736c3d"
+  version "0.15.5"
+  sha256 "8abac1520d5c78715c859f7e01ae75a64cab0fd1a4579a65feb04f7cf9700212"
 
   url "https://github.com/alidevs/loupe/releases/download/v#{version}/Loupe-#{version}.zip"
   name "Loupe"
