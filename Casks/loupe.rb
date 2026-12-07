@@ -16,11 +16,16 @@ cask "loupe" do
 
   app "Loupe.app"
 
-  # Passwords live in the login keychain (service dev.loupe.prototype); zap does not remove them.
+  # Passwords live in the login keychain (service io.github.alidevs.loupe, and dev.loupe.prototype for Loupe 0.15.3
+  # and earlier, kept after the upgrade); zap does not remove them.
   zap trash: [
     "~/Library/Application Support/dev.loupe.prototype",
+    "~/Library/Application Support/io.github.alidevs.loupe",
     "~/Library/Caches/dev.loupe.prototype",
+    "~/Library/Caches/io.github.alidevs.loupe",
     "~/Library/Preferences/dev.loupe.prototype.plist",
+    "~/Library/Preferences/io.github.alidevs.loupe.plist",
     "~/Library/WebKit/dev.loupe.prototype",
+    "~/Library/WebKit/io.github.alidevs.loupe",
   ]
 end
